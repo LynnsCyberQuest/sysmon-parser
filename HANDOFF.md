@@ -55,10 +55,11 @@ work, use the full path, or restart the shell so it picks up the updated PATH.
 
 ## What's left to do
 
-- No automated test suite — all verification so far has been manual, ad hoc runs against the
-  three sample files. Worth adding a `pytest`-based suite (e.g. testing `parse_event`,
-  `matches_filters`, and `apply_filters` directly, plus end-to-end CLI invocations) if this
-  tool keeps growing.
+- **Next planned step: unit tests for the filter logic.** No automated test suite exists yet —
+  all verification so far has been manual, ad hoc runs against the three sample files. Add a
+  `pytest`-based suite covering `matches_filters` and `apply_filters` directly (case-insensitivity
+  for Image/User/CommandLine, AND-combining across multiple filters, `None`-field handling, and
+  the single-object-vs-array output shape rules), plus end-to-end CLI invocations.
 - Only handles Event ID 1 (Process Creation). Other Sysmon event types (network connections,
   file creation, registry events, etc.) aren't parsed.
 - Only accepts XML input. Raw `.evtx` binary logs need to be converted to XML first (e.g. via
