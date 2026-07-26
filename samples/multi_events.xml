@@ -1,0 +1,131 @@
+<Events xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"/>
+      <EventID>1</EventID>
+      <Version>5</Version>
+      <Level>4</Level>
+      <Task>1</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-07-26T18:42:07.123456700Z"/>
+      <EventRecordID>123456</EventRecordID>
+      <Correlation/>
+      <Execution ProcessID="4568" ThreadID="4820"/>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>DESKTOP-JLDP37.local</Computer>
+      <Security UserID="S-1-5-18"/>
+    </System>
+    <EventData>
+      <Data Name="RuleName">-</Data>
+      <Data Name="UtcTime">2026-07-26 18:42:07.123</Data>
+      <Data Name="ProcessGuid">{c1b4e6a2-1a2f-668a-0100-000000001200}</Data>
+      <Data Name="ProcessId">9124</Data>
+      <Data Name="Image">C:\Windows\System32\whoami.exe</Data>
+      <Data Name="FileVersion">10.0.19041.1</Data>
+      <Data Name="Description">Displays logged on user information</Data>
+      <Data Name="Product">Microsoft&#174; Windows® Operating System</Data>
+      <Data Name="Company">Microsoft Corporation</Data>
+      <Data Name="OriginalFileName">whoami.exe</Data>
+      <Data Name="CommandLine">whoami.exe</Data>
+      <Data Name="CurrentDirectory">C:\Users\jldp37\</Data>
+      <Data Name="User">DESKTOP-JLDP37\jldp37</Data>
+      <Data Name="LogonGuid">{c1b4e6a2-1938-668a-0200-0000d0a70200}</Data>
+      <Data Name="LogonId">0x2a7d0</Data>
+      <Data Name="TerminalSessionId">1</Data>
+      <Data Name="IntegrityLevel">Medium</Data>
+      <Data Name="Hashes">SHA256=6C2ECFA07AD9C6D5C34C4CF66B4C4A9AC4A6F5E1B5C0B9E8A9A7F9F8E7D6C5B4A</Data>
+      <Data Name="ParentProcessGuid">{c1b4e6a2-1938-668a-0000-000000001100}</Data>
+      <Data Name="ParentProcessId">7280</Data>
+      <Data Name="ParentImage">C:\Windows\System32\cmd.exe</Data>
+      <Data Name="ParentCommandLine">"C:\Windows\System32\cmd.exe"</Data>
+      <Data Name="ParentUser">DESKTOP-JLDP37\jldp37</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"/>
+      <EventID>1</EventID>
+      <Version>5</Version>
+      <Level>4</Level>
+      <Task>1</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-07-26T18:43:11.987654300Z"/>
+      <EventRecordID>123457</EventRecordID>
+      <Correlation/>
+      <Execution ProcessID="4568" ThreadID="4820"/>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>DESKTOP-JLDP37.local</Computer>
+      <Security UserID="S-1-5-18"/>
+    </System>
+    <EventData>
+      <Data Name="RuleName">-</Data>
+      <Data Name="UtcTime">2026-07-26 18:43:11.987</Data>
+      <Data Name="ProcessGuid">{c1b4e6a2-1a5f-668a-0200-000000001300}</Data>
+      <Data Name="ProcessId">9340</Data>
+      <Data Name="Image">C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Data>
+      <Data Name="FileVersion">10.0.19041.1</Data>
+      <Data Name="Description">Windows PowerShell</Data>
+      <Data Name="Product">Microsoft&#174; Windows® Operating System</Data>
+      <Data Name="Company">Microsoft Corporation</Data>
+      <Data Name="OriginalFileName">PowerShell.EXE</Data>
+      <Data Name="CommandLine">powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "Get-Process"</Data>
+      <Data Name="CurrentDirectory">C:\Users\jldp37\</Data>
+      <Data Name="User">DESKTOP-JLDP37\jldp37</Data>
+      <Data Name="LogonGuid">{c1b4e6a2-1938-668a-0200-0000d0a70200}</Data>
+      <Data Name="LogonId">0x2a7d0</Data>
+      <Data Name="TerminalSessionId">1</Data>
+      <Data Name="IntegrityLevel">Medium</Data>
+      <Data Name="Hashes">SHA256=9A3F2B1C8D7E6F5A4B3C2D1E0F9A8B7C6D5E4F3A2B1C0D9E8F7A6B5C4D3E2F1A</Data>
+      <Data Name="ParentProcessGuid">{c1b4e6a2-1938-668a-0000-000000001100}</Data>
+      <Data Name="ParentProcessId">7280</Data>
+      <Data Name="ParentImage">C:\Windows\System32\cmd.exe</Data>
+      <Data Name="ParentCommandLine">"C:\Windows\System32\cmd.exe"</Data>
+      <Data Name="ParentUser">DESKTOP-JLDP37\jldp37</Data>
+    </EventData>
+  </Event>
+  <Event>
+    <System>
+      <Provider Name="Microsoft-Windows-Sysmon" Guid="{5770385f-c22a-43e0-bf4c-06f5698ffbd9}"/>
+      <EventID>1</EventID>
+      <Version>5</Version>
+      <Level>4</Level>
+      <Task>1</Task>
+      <Opcode>0</Opcode>
+      <Keywords>0x8000000000000000</Keywords>
+      <TimeCreated SystemTime="2026-07-26T18:45:02.556123400Z"/>
+      <EventRecordID>123458</EventRecordID>
+      <Correlation/>
+      <Execution ProcessID="4568" ThreadID="4820"/>
+      <Channel>Microsoft-Windows-Sysmon/Operational</Channel>
+      <Computer>DESKTOP-JLDP37.local</Computer>
+      <Security UserID="S-1-5-21-1111111111-2222222222-3333333333-1001"/>
+    </System>
+    <EventData>
+      <Data Name="RuleName">-</Data>
+      <Data Name="UtcTime">2026-07-26 18:45:02.556</Data>
+      <Data Name="ProcessGuid">{c1b4e6a2-1ade-668a-0300-000000001400}</Data>
+      <Data Name="ProcessId">2244</Data>
+      <Data Name="Image">C:\Windows\System32\net.exe</Data>
+      <Data Name="FileVersion">10.0.19041.1</Data>
+      <Data Name="Description">Net Command</Data>
+      <Data Name="Product">Microsoft&#174; Windows® Operating System</Data>
+      <Data Name="Company">Microsoft Corporation</Data>
+      <Data Name="OriginalFileName">net.exe</Data>
+      <Data Name="CommandLine">net user administrator /active:yes</Data>
+      <Data Name="CurrentDirectory">C:\Users\jldp37\</Data>
+      <Data Name="User">DESKTOP-JLDP37\jldp37</Data>
+      <Data Name="LogonGuid">{c1b4e6a2-1938-668a-0200-0000d0a70200}</Data>
+      <Data Name="LogonId">0x2a7d0</Data>
+      <Data Name="TerminalSessionId">1</Data>
+      <Data Name="IntegrityLevel">High</Data>
+      <Data Name="Hashes">SHA256=1F2E3D4C5B6A798877665544332211009988776655443322110099887766AA</Data>
+      <Data Name="ParentProcessGuid">{c1b4e6a2-1a5f-668a-0200-000000001300}</Data>
+      <Data Name="ParentProcessId">9340</Data>
+      <Data Name="ParentImage">C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe</Data>
+      <Data Name="ParentCommandLine">powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "Get-Process"</Data>
+      <Data Name="ParentUser">DESKTOP-JLDP37\jldp37</Data>
+    </EventData>
+  </Event>
+</Events>
